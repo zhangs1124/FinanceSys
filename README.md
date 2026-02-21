@@ -59,3 +59,7 @@ uv run python main.py
 ```
 * 服務端點： `http://localhost:8000/`
 * 健康檢查： `http://localhost:8000/health`
+
+
+https://github.com/zhangs1124/FinanceSys.git 
+
